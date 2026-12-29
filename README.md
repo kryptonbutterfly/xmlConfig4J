@@ -125,6 +125,7 @@ This project is licensed under Apache License 2.0 - see the [LICENSE](https://gi
 
 Please do contribute!
 Any help with this project is greatly appreciated.
+See the [contributing guide](CONTRIBUTING.md) for build instructions, tests and pull requests.
 
 ## Example
 
